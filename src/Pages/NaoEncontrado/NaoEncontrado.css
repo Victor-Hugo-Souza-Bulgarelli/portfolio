@@ -1,0 +1,21 @@
+.ErroContent {
+  flex: 1;                     /* ocupa o espaço do main */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;      /* centraliza vertical */
+  align-items: center;          /* centraliza horizontal */
+  text-align: center;
+  color: white;
+}
+
+.ErroContent h1 {
+  font-size: 80px;
+  margin: 0;
+  color: #e63946;
+}
+
+.ErroContent p {
+  font-size: 20px;
+  margin-top: 10px;
+  color: #bbb;
+}

@@ -36,3 +36,31 @@
     transform: rotate(360deg);
   }
 }
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  min-height: 100vh;         /* altura total da tela */
+  display: flex;
+  flex-direction: column;
+  background-color: #1C1C1C; /* fundo escuro */
+}
+
+.app-header {
+  padding: 20px;
+  background-color: #3b3b3c;
+  color: white;
+}
+
+.conteudo {
+  flex: 1;                   /* ocupa espaço entre header e footer */
+  display: flex;             /* deixa o main um flex container */
+  flex-direction: column;    /* organiza páginas em coluna */
+  justify-content: center;    /* centraliza vertical */
+  align-items: center;        /* centraliza horizontal */
+  text-align: center;
+}

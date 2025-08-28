@@ -1,0 +1,11 @@
+.footer {
+  background-color: #1a1a1a; /* fundo escuro do rodapé */
+  color: #f1f1f1;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+  border-top: 1px solid #333;
+
+  width: 100%;   /* ocupa 100% da largura da tela */
+  margin: 0;     /* garante que não crie barra lateral */
+}

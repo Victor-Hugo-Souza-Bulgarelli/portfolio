@@ -1,0 +1,48 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  background-color: #1c1c1c; /* fundo escuro */
+  color: #f1f1f1;
+  padding: 0 40px;
+}
+
+
+.imagem {
+  flex: 0 0 auto;
+  height: 400; /* não deixa a imagem esticar, ocupa só o espaço dela */
+}
+
+
+
+.conteudo {
+  flex: 1;
+  padding-left: 40px;
+}
+
+.conteudo h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.conteudo h1 span {
+  color: #1e90ff;
+  border-bottom: 3px solid #1e90ff;
+  padding-bottom: 5px;
+}
+
+.conteudo p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #ccc;
+  max-width: 500px;
+}
+
+.botoes {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}

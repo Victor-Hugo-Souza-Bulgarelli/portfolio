@@ -1,24 +1,26 @@
-import logo from './logo.svg';
+import { BrowserRouter } from "react-router-dom";
+import MenuLink from "./components/MenuLink";
+import AppRoutes from "./Routes";
+import Footer from "./components/Footer";
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <div className="App"> {/* unificado para A maiúsculo */}
+        <header className="app-header">
+          <MenuLink to="/" className="link">Início</MenuLink>
+          <MenuLink to="/sobremim" className="link">Sobre mim</MenuLink>
+          <MenuLink to="/projetos" className="link">Projetos</MenuLink>
+        </header>
+
+        <main className="conteudo">
+          <AppRoutes />
+        </main>
+
+        <Footer /> {/* Footer sempre no final */}
+      </div>
+    </BrowserRouter>
   );
 }
 
