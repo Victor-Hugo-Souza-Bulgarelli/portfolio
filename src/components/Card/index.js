@@ -10,9 +10,12 @@ function Card({ Titulo, Descricao, url }) {
       <p>{Descricao || "Sem descrição"}</p>
       <div className={styles.card_footer}>
         <div className={styles.card_icones}>
-          <FaHtml5 />
-          <FaReact />
-          <FaJs />
+          {linguagem === 'HTML' && <FaHtml5 />}
+          {linguagem === 'CSS' && <FaCss3Alt />}
+          {linguagem === 'JavaScript' && <FaJs />}
+          {linguagem === 'C#' && <TbBrandCSharp />
+          }
+          {titulo.toLowerCase().includes('react') && <FaReact />}
         </div>
         <Link to={url || "#"} className={styles.card_button}>
           <BsArrowRight />

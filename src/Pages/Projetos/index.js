@@ -27,6 +27,7 @@ function Projetos() {
               Titulo={repos.name}
               Descricao={repos.description}
               url={repos.html_url}
+              linguagem={repos.language}
             />
           ))}
         </div>
