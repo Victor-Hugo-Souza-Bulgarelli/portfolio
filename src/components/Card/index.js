@@ -2,8 +2,11 @@ import { BsArrowRight } from 'react-icons/bs';
 import styles from './Card.module.css';
 import { FaHtml5, FaJs, FaReact } from "react-icons/fa";
 import { Link } from 'react-router-dom';
+import { FaCss3Alt } from "react-icons/fa";
+import { TbBrandCSharp } from "react-icons/tb";
 
-function Card({ Titulo, Descricao, url }) {
+
+function Card({ Titulo, Descricao, url, linguagem}) {
   return (
     <section className={styles.card}>
       <h3>{Titulo}</h3>
@@ -15,7 +18,7 @@ function Card({ Titulo, Descricao, url }) {
           {linguagem === 'JavaScript' && <FaJs />}
           {linguagem === 'C#' && <TbBrandCSharp />
           }
-          {titulo.toLowerCase().includes('react') && <FaReact />}
+          {Titulo.toLowerCase().includes('react') && <FaReact />}
         </div>
         <Link to={url || "#"} className={styles.card_button}>
           <BsArrowRight />
